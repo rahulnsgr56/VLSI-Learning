@@ -1,5 +1,3 @@
-
-
 \# VLSI Learning Journey
 
 
@@ -27,4 +25,6 @@ This repository documents my learning, notes, experiments, and progress in VLSI.
 \- Explore digital electronics.
 
 \- Develop practical VLSI design skills.
+https://github.com/rahulnsgr56/VLSI-Learning
+https://github.com/rahulnsgr56
 
