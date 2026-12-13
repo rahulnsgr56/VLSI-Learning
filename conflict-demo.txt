@@ -1,2 +1,1 @@
-Original VLSI content
-VLSI design is important for semiconductor technology.
+Main branch version of VLSI content.
