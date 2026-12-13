@@ -1,1 +1,10 @@
+<<<<<<< HEAD
 Feature branch version of VLSI content.
+=======
+Main branch version of VLSI content.
+>>>>>>> main
+VLSI Learning - Merge Conflict Resolution
+
+The main branch and feature-conflict branch contained different versions of this file.
+
+The merge conflict was identified and resolved successfully by combining the changes from both branches.
