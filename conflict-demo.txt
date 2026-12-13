@@ -1,1 +1,2 @@
 Original VLSI content
+VLSI design is important for semiconductor technology.
